@@ -1,15 +1,45 @@
 {
   "schemaVersion": 2,
   "contentVersion": 21,
-  "nextArticleNumber": 21,
+  "nextArticleNumber": 22,
   "seasonSystem": {
     "currentCode": "AAA",
     "currentSeason": "2025-2026",
     "starts": "2025-11-01",
     "ends": "2026-10-31"
   },
-  "updatedAt": "2026-12-29T14:08:12.916Z",
+  "updatedAt": "2026-12-29T14:44:00.000Z",
   "articles": [
+    {
+      "id": "A0000021AAB",
+      "number": 21,
+      "seasonCode": "AAB",
+      "season": "2026-2027",
+      "status": "published",
+      "type": "actualite",
+      "category": "Vie de l’association",
+      "categoryKey": "association",
+      "title": "Programme 2027 de l’association",
+      "summary": "Découvrez le programme 2027 : réunions techniques horticoles, cours d’art floral, excursions et visites de jardins. Une année de découvertes et de convivialité autour du jardin.",
+      "date": "",
+      "publishedAt": "2026-12-29T14:44:00.000Z",
+      "layoutCode": "H28",
+      "event": null,
+      "placements": {
+        "news": true,
+        "homeLatest": true,
+        "upcomingEvents": false
+      },
+      "metrics": {
+        "photoCount": 0,
+        "uploadedPhotoCount": 0,
+        "expectedPhotoCount": 0,
+        "documentCount": 0,
+        "hasGallery": false,
+        "mediaImportPending": false
+      },
+      "path": "actualites/A0000021AAB/contenu.json"
+    },
     {
       "id": "A0000020AAB",
       "number": 20,

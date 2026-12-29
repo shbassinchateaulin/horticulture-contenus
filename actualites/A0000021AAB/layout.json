@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  "id": "A0000021AAB",
+  "seasonCode": "AAB",
+  "layoutCode": "H28",
+  "layoutName": "Texte uniquement",
+  "photoCount": 0,
+  "documentCount": 0,
+  "photos": [],
+  "documents": [],
+  "rules": {
+    "requiresPhotos": false,
+    "maxInlinePhotos": 0,
+    "galleryAfter": 9
+  }
+}
