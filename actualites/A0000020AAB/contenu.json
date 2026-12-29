@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "id": "A0000020AAB",
+  "number": 20,
+  "seasonCode": "AAB",
+  "season": "2026-2027",
+  "status": "published",
+  "type": "actualite",
+  "category": "Conférences",
+  "categoryKey": "conferences",
+  "title": "LE POTAGER EN CARRÉS",
+  "summary": "Découvrez le potager en carrés ! Une méthode astucieuse, accessible à tous et idéale pour profiter de légumes frais et savoureux, même dans un espace réduit.\n\nVenez découvrir ses avantages, ses techniques et ses astuces lors d'une rencontre organisée par la Société d'Horticulture et animée par Isabelle McMenemy.",
+  "date": "2027-01-27",
+  "publishedAt": "2026-12-29T14:08:12.916Z",
+  "layoutCode": "H19",
+  "coverImage": "medias/photo-001.webp",
+  "text": "Si vous souhaitez produire vos légumes sans y consacrer beaucoup de temps, si vous manquer de place dans votre jardin pour y installer un potager traditionnel, ou que votre consommation de légumes est limitée, cette pratique est faite pour vous.\nLors de la réunion organisée par la Société d’Horticulture le Samedi 27 janvier, à 15 h au lycée agricole de Châteaulin, Isabelle MCMENEMY présentera les avantages, la méthode et les astuces pour conduire ces planches de culture en carrés qui vous permettront d’apprécier votre propre production de légumes.\nLa réunion est ouverte gratuitement à tous les amateurs.",
+  "photos": [
+    {
+      "src": "medias/photo-001.webp",
+      "order": 1
+    },
+    {
+      "src": "medias/photo-002.webp",
+      "order": 2
+    },
+    {
+      "src": "medias/photo-003.webp",
+      "order": 3
+    }
+  ],
+  "documents": [],
+  "event": {
+    "date": "2027-01-27",
+    "time": "",
+    "location": "",
+    "category": ""
+  },
+  "placements": {
+    "news": true,
+    "homeLatest": true,
+    "upcomingEvents": true
+  },
+  "metrics": {
+    "photoCount": 3,
+    "uploadedPhotoCount": 3,
+    "expectedPhotoCount": 3,
+    "documentCount": 0,
+    "hasGallery": false,
+    "mediaImportPending": false
+  }
+}
